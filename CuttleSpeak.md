@@ -7,3 +7,8 @@ The Neopixel ring takes 5V optimally. A 1000uF capacitor should go between the p
 ![](https://cdn-learn.adafruit.com/assets/assets/000/030/892/original/leds_Wiring-Diagram.png?1456961114)
 
 I am currently using the ISIM 5V power supply and a breadboard for the power connections.
+
+```arduino
+Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_RGBW + NEO_KHZ800);
+```
+When setting up the software, these neopixels have RGBW lights, so you must set 
