@@ -1,6 +1,17 @@
 ## Overview
 The OAK Architecture's hind-brain is built upon the Arduino Teensie 3.5, which uses a different Arduino environment than the usual Arduino development boards. The following is a guide to setting up the environment for writing code to Teensies and use Rosserial with them.
 
+## Setting up Arduino IDE
+1. Download Linux version of the Arduino 1.8.3 IDE ([link](https://www.arduino.cc/en/main/software))
+2. Extract arduino folder to your home directory, then move it to /opt: `sudo mv <file> <location>`
+3. Run the install.sh executable inside the arduino folder: `./install.sh`
+4. Download Linux version of Teensieduino 1.37 ([link](https://www.pjrc.com/teensy/td_download.html))
+5. Navigate to Downloads folder and make the Teensieduino file an executable: `chmod +x <Teensieduino file>` _(in_ `~/Downloads` _)_
+6. Run the executable and navigate the install window that follows: `./<Teensieduino file`
+7. Upon being asked the location for install, select your newly installed arduino folder in /opt: _(in_ `/opt/<arduino>` _)_
+8. Go into oak/Teensy Patch and copy the resulting files into `/opt/<arduino>/hardware/teensy/avr/cores/teensy3
+9. 
+
 ## Setting up Rosserial
 *Note: This process is necessary because Rosserial on Indigo has not been updated to allow class members to be callbacks for subscribers. A pull request has been submitted to fix the problem, and these commands may be deprecated in the future.*
 1. Clone [olinrobotics/rosserial](https://github.com/olinrobotics/rosserial) into your catkin workspace source directory: `git clone https://github.com/olinrobotics/rosserial.git` _(in_ `??/catkin_ws/src`_)_
