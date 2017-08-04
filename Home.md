@@ -7,5 +7,8 @@
 
 ## Table of Contents
 1. **General**
+2. **Software**
+- Arduino Environment Setup: Tutorial on setting up your arduino environment to work with Teensies and ROSserial ([documentation](https://github.com/olinrobotics/oak/wiki/Software:-Setting-up-Arduino-Environment))
+3. **Hardware**
 
-*Connor Novak last edited on 08/02/17.*
+*Connor Novak last edited on 08/04/17.*
