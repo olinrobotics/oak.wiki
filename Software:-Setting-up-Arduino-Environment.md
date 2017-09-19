@@ -40,7 +40,9 @@ git clone https://github.com/olinrobotics/rosserial.git
 sudo apt-get remove ros-indigo-rosserial
 ```
 3. Checkout the indigo devel branch within the rosserial directory that you just cloned. 
-```git checkout indigo-devel```
+```
+git checkout indigo-devel
+```
 4. Catkin make in your catkin workspace:
 ```
 cd catkin_ws/
