@@ -10,13 +10,13 @@ sudo mv arduino-#.#.# /opt
 ```
 3. Run the install.sh executable inside the arduino folder: 
 ```
-cd /opt/arduino-#.#.#
+cd /opt/arduino-#.#.#/
 ./install.sh
 ```
 
 ## Setting up for the Teensy
-1. Download Linux 64 bit version of [Teensieduino 1.39](https://www.pjrc.com/teensy/td_download.html)
-2. Navigate to Downloads folder and make the Teensieduino file an executable: 
+1. Download Linux 64 bit version of [Teensyduino 1.39](https://www.pjrc.com/teensy/td_download.html)
+2. Navigate to Downloads folder and make the Teensyduino file an executable: 
 ```
 cd Downloads/
 chmod +x TeensyduinoInstall.linux64
